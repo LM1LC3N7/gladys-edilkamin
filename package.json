@@ -1,6 +1,6 @@
 {
   "name": "gladys-edilkamin",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "private": true,
   "description": "Gladys Assistant external integration for Edilkamin \"The Mind\" pellet stoves (Edilkamin cloud, unofficial API). Not affiliated with Edilkamin.",
   "type": "module",
