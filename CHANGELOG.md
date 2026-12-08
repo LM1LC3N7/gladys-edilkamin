@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Fixed
+
+- French trademark notice: elision ("d'") before the owner's name
+
 ## [0.1.5] - 2026-12-08
 
 ### Changed
