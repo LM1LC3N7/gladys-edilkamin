@@ -111,5 +111,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 Apache-2.0 (see [LICENSE](LICENSE)); the ported logic is MIT (edilkamin.py)
 and Apache-2.0 (pycognito), see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-Edilkamin and The Mind are trademarks of Edilkamin; this project is not
-affiliated with Edilkamin.
+The Mind is a trademark of Edilkamin.
+Edilkamin and its logo are trademarks of EDILKAMIN S.p.A. This integration is unofficial and is not affiliated with, endorsed or sponsored by EDILKAMIN S.p.A.

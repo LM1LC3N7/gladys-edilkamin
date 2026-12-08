@@ -151,5 +151,5 @@ stove, plus three reads within the minute after a command.
   computation.
 - See `THIRD_PARTY_NOTICES.md`.
 
-Edilkamin and The Mind are trademarks of Edilkamin; this project is not
-affiliated with Edilkamin.
+The Mind is a trademark of Edilkamin.
+Edilkamin and its logo are trademarks of EDILKAMIN S.p.A. This integration is unofficial and is not affiliated with, endorsed or sponsored by EDILKAMIN S.p.A.

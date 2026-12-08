@@ -59,3 +59,5 @@ SOFTWARE.
 - Licence: Apache License 2.0, whose full text is the `LICENSE` file shipped
   with this integration (and copied into its Docker image). pycognito ships
   no `NOTICE` file.
+
+Edilkamin and its logo are trademarks of EDILKAMIN S.p.A. This integration is unofficial and is not affiliated with, endorsed or sponsored by EDILKAMIN S.p.A.

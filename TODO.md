@@ -211,3 +211,4 @@ alarm_reset` is not used (its meaning is unclear).
 ## Next patch
 
 - Migration review minors: see `_lots/migration-reviews/w15-gladys-edilkamin-r1.md`.
+- 2026-12-08 — Logo: permitted; no terms, legal or trademark page on https://www.edilkamin.com (privacy and cookie policy only, no clause on logos); logo = https://www.edilkamin.com/assets-landing/img/edilkamin-logo.png (logo of the official landing page, light version on a dark card); holder EDILKAMIN S.p.A. read in the footer of https://www.edilkamin.com.

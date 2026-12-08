@@ -159,5 +159,5 @@ par poêle, plus trois lectures dans la minute qui suit une commande.
   SRP.
 - Voir `THIRD_PARTY_NOTICES.md`.
 
-Edilkamin et The Mind sont des marques d'Edilkamin ; ce projet est sans lien
-avec Edilkamin.
+The Mind est une marque d'Edilkamin.
+Edilkamin et son logo sont des marques de EDILKAMIN S.p.A. Cette intégration est non officielle, sans lien avec EDILKAMIN S.p.A. ni approuvée par EDILKAMIN S.p.A.
